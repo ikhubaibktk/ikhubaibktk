@@ -5,14 +5,14 @@
 
 <!-- Typing line -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C9A227&center=true&vCenter=true&width=640&lines=Building+practical+AI+projects;Learning+React%2C+Flutter+%26+machine+learning;Open+to+internships+%26+freelance+work" alt="Building practical AI projects. Learning React, Flutter and machine learning. Open to internships and freelance work." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Building+practical+AI+projects;Learning+React%2C+Flutter+%26+machine+learning;Open+to+internships+%26+freelance+work" alt="Building practical AI projects. Learning React, Flutter and machine learning. Open to internships and freelance work." />
 </p>
 
 <!-- Contact -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/ikhubaibktk/"><img src="https://img.shields.io/badge/LinkedIn-10243E?style=for-the-badge&logo=linkedin&logoColor=C9A227" alt="LinkedIn" /></a>
-  <a href="mailto:ikhubaib82@gmail.com"><img src="https://img.shields.io/badge/Email-10243E?style=for-the-badge&logo=gmail&logoColor=C9A227" alt="Email" /></a>
-  <a href="https://github.com/ikhubaibktk"><img src="https://img.shields.io/badge/GitHub-10243E?style=for-the-badge&logo=github&logoColor=C9A227" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/ikhubaibktk/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=2F81F7" alt="LinkedIn" /></a>
+  <a href="mailto:ikhubaib82@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=2F81F7" alt="Email" /></a>
+  <a href="https://github.com/ikhubaibktk"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=2F81F7" alt="GitHub" /></a>
 </p>
 
 ## About me

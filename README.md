@@ -53,8 +53,8 @@ React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, scikit-learn
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,flutter,mongodb,neo4j,pytorch,sklearn,tensorflow,gcp,aws,vercel&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,flutter,mongodb,neo4j,pytorch,sklearn,tensorflow,gcp,aws,vercel&theme=light" alt="React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, scikit-learn, TensorFlow, Google Cloud, AWS, Vercel" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,flutter,mongodb,pytorch,sklearn,tensorflow,gcp,aws,vercel&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,flutter,mongodb,pytorch,sklearn,tensorflow,gcp,aws,vercel&theme=light" alt="React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, scikit-learn, TensorFlow, Google Cloud, AWS, Vercel" />
   </picture>
 </p>
 

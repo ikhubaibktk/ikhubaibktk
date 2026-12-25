@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Selected work">
+<rect width="1200" height="620" fill="#090D10"/><g stroke="#00D9A0" stroke-opacity="0.05"><line x1="0" y1="0" x2="0" y2="620"/><line x1="60" y1="0" x2="60" y2="620"/><line x1="120" y1="0" x2="120" y2="620"/><line x1="180" y1="0" x2="180" y2="620"/><line x1="240" y1="0" x2="240" y2="620"/><line x1="300" y1="0" x2="300" y2="620"/><line x1="360" y1="0" x2="360" y2="620"/><line x1="420" y1="0" x2="420" y2="620"/><line x1="480" y1="0" x2="480" y2="620"/><line x1="540" y1="0" x2="540" y2="620"/><line x1="600" y1="0" x2="600" y2="620"/><line x1="660" y1="0" x2="660" y2="620"/><line x1="720" y1="0" x2="720" y2="620"/><line x1="780" y1="0" x2="780" y2="620"/><line x1="840" y1="0" x2="840" y2="620"/><line x1="900" y1="0" x2="900" y2="620"/><line x1="960" y1="0" x2="960" y2="620"/><line x1="1020" y1="0" x2="1020" y2="620"/><line x1="1080" y1="0" x2="1080" y2="620"/><line x1="1140" y1="0" x2="1140" y2="620"/><line x1="1200" y1="0" x2="1200" y2="620"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="480" x2="1200" y2="480"/><line x1="0" y1="540" x2="1200" y2="540"/><line x1="0" y1="600" x2="1200" y2="600"/></g>
+<text x="56" y="64" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#00D9A0" letter-spacing="4">05 / SELECTED WORK</text>
+<text x="52" y="130" font-family="Helvetica,Arial,sans-serif" font-size="58" font-weight="900" fill="#EAF2EF">Shipped, not just studied<tspan fill="#00D9A0">.</tspan></text>
+<rect x="56" y="170" width="528" height="360" rx="18" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.45"/>
+<text x="92" y="226" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#00D9A0" letter-spacing="3">FEATURED / 01</text>
+<text x="92" y="292" font-family="Helvetica,Arial,sans-serif" font-size="46" font-weight="900" fill="#EAF2EF">Smart Load</text>
+<text x="92" y="344" font-family="Helvetica,Arial,sans-serif" font-size="46" font-weight="900" fill="#EAF2EF">Shedding<tspan fill="#00D9A0">.</tspan></text>
+<text x="92" y="392" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#82938E">AI grid control for Islamabad -</text>
+<text x="92" y="418" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#82938E">8 search and optimization algorithms</text>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15">
+<rect x="92" y="448" width="150" height="38" rx="19" fill="#090D10" stroke="#00D9A0" stroke-opacity="0.5"/><text x="112" y="473" fill="#EAF2EF">43 tests pass</text>
+<rect x="256" y="448" width="170" height="38" rx="19" fill="#090D10" stroke="#00D9A0" stroke-opacity="0.5"/><text x="276" y="473" fill="#EAF2EF">Python / Tkinter</text></g>
+<circle cx="500" cy="240" r="34" fill="none" stroke="#00D9A0" stroke-width="3"/><path d="M506 214 L486 246 L498 246 L492 268 L514 236 L501 236 Z" fill="#00D9A0"/><g><rect x="612" y="170" width="256" height="172" rx="16" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.3"/>
+<text x="638" y="222" font-family="Helvetica,Arial,sans-serif" font-size="32" font-weight="900" fill="#00D9A0" fill-opacity="0.4">02</text>
+<text x="638" y="266" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#EAF2EF">SecureVault</text>
+<text x="638" y="294" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#82938E">Microfinance security</text>
+<text x="638" y="320" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#36BFC0">Flask / AES-GCM</text></g><g><rect x="884" y="170" width="256" height="172" rx="16" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.3"/>
+<text x="910" y="222" font-family="Helvetica,Arial,sans-serif" font-size="32" font-weight="900" fill="#00D9A0" fill-opacity="0.4">03</text>
+<text x="910" y="266" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#EAF2EF">Orbit Wear</text>
+<text x="910" y="294" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#82938E">Live e-commerce store</text>
+<text x="910" y="320" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#36BFC0">WordPress / Woo</text></g><g><rect x="612" y="358" width="256" height="172" rx="16" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.3"/>
+<text x="638" y="410" font-family="Helvetica,Arial,sans-serif" font-size="32" font-weight="900" fill="#00D9A0" fill-opacity="0.4">04</text>
+<text x="638" y="454" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#EAF2EF">Student Mgmt</text>
+<text x="638" y="482" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#82938E">Console system + GPA</text>
+<text x="638" y="508" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#36BFC0">Java</text></g><g><rect x="884" y="358" width="256" height="172" rx="16" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.3"/>
+<text x="910" y="410" font-family="Helvetica,Arial,sans-serif" font-size="32" font-weight="900" fill="#00D9A0" fill-opacity="0.4">05</text>
+<text x="910" y="454" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#EAF2EF">BookIt</text>
+<text x="910" y="482" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#82938E">Room booking, date logic</text>
+<text x="910" y="508" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#36BFC0">Python</text></g>
+<text x="56" y="582" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#82938E">FULL SOURCE + DOCS IN PINNED REPOSITORIES BELOW</text>
+</svg>

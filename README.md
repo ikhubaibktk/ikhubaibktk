@@ -1,12 +1,12 @@
 <!-- KHUBAIB.OS — a personal developer operating environment -->
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Muhammad Khubaib — Software Engineering, AI, Creative Development. COMSATS University Islamabad, Class of 2029. Status: open to internships and freelance work." />
+  <img width="100%" src="assets/hero.svg" width="100%" alt="Muhammad Khubaib — Software Engineering, AI, Creative Development. COMSATS University Islamabad, Class of 2029. Status: open to internships and freelance work." />
 </p>
 <p align="center">
-  <img src="assets/philosophy.svg" width="100%" alt="Philosophy: clean, modern design. Well-structured code. AI for real-world problems." />
+  <img width="100%" src="assets/philosophy.svg" width="100%" alt="Philosophy: clean, modern design. Well-structured code. AI for real-world problems." />
 </p>
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />
+  <img width="100%" src="assets/stack.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />
 </p>
 <p align="center">
   <picture>
@@ -21,7 +21,13 @@
   </picture>
 </p>
 <p align="center">
-  <img src="assets/contact.svg" width="100%" alt="Let's build something real. Open to internships, freelance work and collaborations." />
+  <img width="100%" src="assets/projects.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt" />
+</p>
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/ikhubaibktk/ikhubaibktk/output/github-snake.svg" alt="Contribution snake animation" />
+</p>
+<p align="center">
+  <img width="100%" src="assets/contact.svg" width="100%" alt="Let's build something real. Open to internships, freelance work and collaborations." />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/ikhubaibktk/"><img src="https://img.shields.io/badge/LinkedIn-11191B?style=flat-square&logo=linkedin&logoColor=00D9A0" alt="LinkedIn" /></a>

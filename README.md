@@ -3,7 +3,7 @@
   <img width="100%" src="assets/hero.svg" width="100%" alt="Muhammad Khubaib — Software Engineering, AI, Creative Development. COMSATS University Islamabad, Class of 2029. Status: open to internships and freelance work." />
 </p>
 <p align="center">
-  <img width="100%" src="assets/philosophy.svg" width="100%" alt="Philosophy: clean, modern design. Well-structured code. AI for real-world problems." />
+  <img width="100%" src="assets/philosophy-v2.svg" width="100%" alt="Philosophy: clean, modern design. Well-structured code. AI for real-world problems." />
 </p>
 <p align="center">
   <img width="100%" src="assets/stack.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />

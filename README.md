@@ -6,7 +6,7 @@
   <img width="100%" src="assets/philosophy-v2.svg" width="100%" alt="Philosophy: clean, modern design. Well-structured code. AI for real-world problems." />
 </p>
 <p align="center">
-  <img width="100%" src="assets/stack-v2.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />
+  <img width="100%" src="assets/stack-v3.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />
 </p>
 <p align="center">
   <picture>

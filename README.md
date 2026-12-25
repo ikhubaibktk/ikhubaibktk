@@ -21,7 +21,7 @@
   </picture>
 </p>
 <p align="center">
-  <img width="100%" src="assets/projects.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt" />
+  <img width="100%" src="assets/projects-v2.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt" />
 </p>
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/ikhubaibktk/ikhubaibktk/output/github-snake.svg" alt="Contribution snake animation" />

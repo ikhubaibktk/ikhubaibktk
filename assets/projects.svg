@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Selected work">
+<rect width="1200" height="470" fill="#090D10"/>
+<text x="56" y="70" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#00D9A0" letter-spacing="4">05 / SELECTED WORK</text>
+<text x="52" y="128" font-family="Helvetica,Arial,sans-serif" font-size="52" font-weight="900" fill="#EAF2EF">Shipped, not just studied<tspan fill="#00D9A0">.</tspan></text>
+<g><rect x="56" y="150" width="200" height="250" rx="14" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.25"/>
+<text x="78" y="205" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="900" fill="#00D9A0" fill-opacity="0.35">01</text>
+<text x="78" y="262" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">Smart</text>
+<text x="78" y="290" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">Load Shedding</text>
+<text x="78" y="330" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">AI grid control</text>
+<text x="78" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">8 algorithms</text>
+<rect x="78" y="368" width="34" height="3" fill="#00D9A0"><animate attributeName="width" values="34;90;34" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="78" y="396" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#36BFC0">Python / Tkinter</text></g><g><rect x="280" y="150" width="200" height="250" rx="14" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.25"/>
+<text x="302" y="205" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="900" fill="#00D9A0" fill-opacity="0.35">02</text>
+<text x="302" y="262" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">SecureVault</text>
+<text x="302" y="290" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF"></text>
+<text x="302" y="330" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">Microfinance</text>
+<text x="302" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">security platform</text>
+<rect x="302" y="368" width="34" height="3" fill="#00D9A0"><animate attributeName="width" values="34;90;34" dur="4s" begin="0.6s" repeatCount="indefinite"/></rect>
+<text x="302" y="396" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#36BFC0">Flask / AES-GCM / Ed2551</text></g><g><rect x="504" y="150" width="200" height="250" rx="14" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.25"/>
+<text x="526" y="205" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="900" fill="#00D9A0" fill-opacity="0.35">03</text>
+<text x="526" y="262" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">Orbit</text>
+<text x="526" y="290" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">Wear</text>
+<text x="526" y="330" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">Live e-commerce</text>
+<text x="526" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">store</text>
+<rect x="526" y="368" width="34" height="3" fill="#00D9A0"><animate attributeName="width" values="34;90;34" dur="4s" begin="1.2s" repeatCount="indefinite"/></rect>
+<text x="526" y="396" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#36BFC0">WordPress / WooCommerce</text></g><g><rect x="728" y="150" width="200" height="250" rx="14" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.25"/>
+<text x="750" y="205" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="900" fill="#00D9A0" fill-opacity="0.35">04</text>
+<text x="750" y="262" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">Student</text>
+<text x="750" y="290" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">Management</text>
+<text x="750" y="330" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">Console system</text>
+<text x="750" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">with GPA</text>
+<rect x="750" y="368" width="34" height="3" fill="#00D9A0"><animate attributeName="width" values="34;90;34" dur="4s" begin="1.7999999999999998s" repeatCount="indefinite"/></rect>
+<text x="750" y="396" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#36BFC0">Java</text></g><g><rect x="952" y="150" width="200" height="250" rx="14" fill="#11191B" stroke="#00D9A0" stroke-opacity="0.25"/>
+<text x="974" y="205" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="900" fill="#00D9A0" fill-opacity="0.35">05</text>
+<text x="974" y="262" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF">BookIt</text>
+<text x="974" y="290" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#EAF2EF"></text>
+<text x="974" y="330" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">Room booking</text>
+<text x="974" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#82938E">with date logic</text>
+<rect x="974" y="368" width="34" height="3" fill="#00D9A0"><animate attributeName="width" values="34;90;34" dur="4s" begin="2.4s" repeatCount="indefinite"/></rect>
+<text x="974" y="396" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#36BFC0">Python</text></g>
+<text x="56" y="445" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#82938E">FULL SOURCE + DOCS IN PINNED REPOSITORIES BELOW</text>
+</svg>

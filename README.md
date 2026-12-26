@@ -21,7 +21,7 @@
   </picture>
 </p>
 <p align="center">
-  <img width="100%" src="assets/projects-v2.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt" />
+  <img width="100%" src="assets/projects-v3.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt" />
 </p>
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/ikhubaibktk/ikhubaibktk/output/github-snake.svg" alt="Contribution snake animation" />
@@ -34,4 +34,4 @@
   <a href="mailto:ikhubaib82@gmail.com"><img src="https://img.shields.io/badge/Email-11191B?style=flat-square&logo=gmail&logoColor=00D9A0" alt="Email" /></a>
   <a href="https://github.com/ikhubaibktk"><img src="https://img.shields.io/badge/GitHub-11191B?style=flat-square&logo=github&logoColor=00D9A0" alt="GitHub" /></a>
 </p>
-<p align="center"><sub><code>ikhubaibktk · Islamabad, Pakistan · 5 projects shipped</code></sub></p>
+<p align="center"><sub><code>ikhubaibktk · Islamabad, Pakistan · 6 projects shipped</code></sub></p>

@@ -6,7 +6,7 @@
   <img width="100%" src="assets/philosophy-v2.svg" width="100%" alt="Philosophy: clean, modern design. Well-structured code. AI for real-world problems." />
 </p>
 <p align="center">
-  <img width="100%" src="assets/stack-v4.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />
+  <img width="100%" src="assets/stack-v5.svg" width="100%" alt="Stack in use: Python, Java, C++, JavaScript, HTML, CSS, SQL, WordPress, WooCommerce, Elementor, MySQL, NumPy, pandas, Matplotlib, Jupyter, Google Colab, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma, Canva. Learning: React, Next.js, Node.js, FastAPI, Flutter, MongoDB, Neo4j, PyTorch, TensorFlow, scikit-learn, MediaPipe, Google Cloud, AWS, Vercel." />
 </p>
 <p align="center">
   <picture>
@@ -21,13 +21,13 @@
   </picture>
 </p>
 <p align="center">
-  <img width="100%" src="assets/projects-v3.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt" />
+  <img width="100%" src="assets/projects-v3.svg" alt="Selected work: Smart Load Shedding, SecureVault, Orbit Wear, Student Management, BookIt, Restaurant RMS" />
 </p>
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/ikhubaibktk/ikhubaibktk/output/github-snake.svg" alt="Contribution snake animation" />
 </p>
 <p align="center">
-  <img width="100%" src="assets/contact-v3.svg" width="100%" alt="Let's build something real. Open to internships, freelance work and collaborations." />
+  <img width="100%" src="assets/contact-v4.svg" width="100%" alt="Let's build something real. Open to internships, freelance work and collaborations." />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/ikhubaibktk/"><img src="https://img.shields.io/badge/LinkedIn-11191B?style=flat-square&logo=linkedin&logoColor=00D9A0" alt="LinkedIn" /></a>

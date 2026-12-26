@@ -27,7 +27,7 @@
   <img width="100%" src="https://raw.githubusercontent.com/ikhubaibktk/ikhubaibktk/output/github-snake.svg" alt="Contribution snake animation" />
 </p>
 <p align="center">
-  <img width="100%" src="assets/contact-v2.svg" width="100%" alt="Let's build something real. Open to internships, freelance work and collaborations." />
+  <img width="100%" src="assets/contact-v3.svg" width="100%" alt="Let's build something real. Open to internships, freelance work and collaborations." />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/ikhubaibktk/"><img src="https://img.shields.io/badge/LinkedIn-11191B?style=flat-square&logo=linkedin&logoColor=00D9A0" alt="LinkedIn" /></a>
